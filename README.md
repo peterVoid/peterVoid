@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi
 
-<!--
-**peterVoid/peterVoid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 5th **Software Engineering student** who fell in love with Javascript, especially Next.js.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript" />
+  <img src="https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript" />
+  <img src="https://img.shields.io/badge/React-111?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Next.js-111?style=for-the-badge&logo=nextdotjs" />
+  <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=nodedotjs" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql" />
+  <img src="https://img.shields.io/badge/Prisma-111?style=for-the-badge&logo=prisma" />
+</div>
+
+---
+
+## 🌐 Social Media
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/haikal-alhakim-b02626287">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/haikal._.12">
+    <img src="https://img.shields.io/badge/Instagram-111?style=for-the-badge&logo=instagram" />
+  </a>
+</div>
