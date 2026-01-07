@@ -14,6 +14,7 @@ I'm a 5th **Software Engineering student** who fell in love with Javascript, esp
   <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=nodedotjs" />
   <img src="https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql" />
   <img src="https://img.shields.io/badge/Prisma-111?style=for-the-badge&logo=prisma" />
+  <img src="https://img.shields.io/badge/Express.js-111?style-for-the-badge&logo=express&logoColor=white" />
 </div>
 
 ---
