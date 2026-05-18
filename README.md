@@ -14,7 +14,7 @@ I'm a 6th **Software Engineering student** who fell in love with Javascript, esp
   <img src="https://img.shields.io/badge/Prisma-111?style=for-the-badge&logo=prisma" />
   <img src="https://img.shields.io/badge/Express.js-111?style-for-the-badge&logo=express&logoColor=white" />
 </div>
----
+
 ## 🌐 Social Media
 <div align="center">
   <a href="https://www.linkedin.com/in/haikal-alhakim-b02626287">
